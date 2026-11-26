@@ -85,15 +85,15 @@ Currently, I am focusing on improving my knowledge of **Java, Python, Data Struc
 
 <table>
   <tr>
-    <td width="40%" valign="middle" align="center">
+   <td width="40%" valign="middle" align="center">
 
-      ![freeCodeCamp](https://img.shields.io/badge/Python%20Developer-freeCodeCamp-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
-      <br/>
-      ![MERN](https://img.shields.io/badge/Full%20Stack-MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
-      <br/>
-      ![Django](https://img.shields.io/badge/Full%20Stack-Django-092E20?style=flat-square&logo=django&logoColor=white)
+![freeCodeCamp](https://img.shields.io/badge/Python%20Developer-freeCodeCamp-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
+<br/>
+![MERN](https://img.shields.io/badge/Full%20Stack-MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<br/>
+![Django](https://img.shields.io/badge/Full%20Stack-Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-    </td>
+</td>  add this
   </tr>
 </table>
 
