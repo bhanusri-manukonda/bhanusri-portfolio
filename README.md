@@ -81,6 +81,22 @@ Currently, I am focusing on improving my knowledge of **Java, Python, Data Struc
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
+### 💻 Developer Focus
+
+<table>
+  <tr>
+    <td width="40%" valign="middle" align="center">
+
+      ![freeCodeCamp](https://img.shields.io/badge/Python%20Developer-freeCodeCamp-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
+      <br/>
+      ![MERN](https://img.shields.io/badge/Full%20Stack-MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
+      <br/>
+      ![Django](https://img.shields.io/badge/Full%20Stack-Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+    </td>
+  </tr>
+</table>
+
 ### Computer Science Fundamentals
 
 - Data Structures and Algorithms (DSA)
