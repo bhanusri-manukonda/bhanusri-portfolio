@@ -83,19 +83,13 @@ Currently, I am focusing on improving my knowledge of **Java, Python, Data Struc
 
 ### 💻 Developer Focus
 
-<table>
-  <tr>
-   <td width="40%" valign="middle" align="center">
-
-![freeCodeCamp](https://img.shields.io/badge/Python%20Developer-freeCodeCamp-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
-<br/>
-![MERN](https://img.shields.io/badge/Full%20Stack-MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
-<br/>
-![Django](https://img.shields.io/badge/Full%20Stack-Django-092E20?style=flat-square&logo=django&logoColor=white)
-
-</td>  add this
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python%20Developer-freeCodeCamp-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white" alt="Python Developer - freeCodeCamp">
+  <br>
+  <img src="https://img.shields.io/badge/Full%20Stack-MERN-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MERN Full Stack">
+  <br>
+  <img src="https://img.shields.io/badge/Full%20Stack-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django Full Stack">
+</p>
 
 ### Computer Science Fundamentals
 
