@@ -1,44 +1,42 @@
-<div align="center">
-
 # 👩‍💻 Bhanusri Manukonda
 
 ### Computer Science Engineering Student | Aspiring Software Developer | Full-Stack Developer
 
-Building practical projects, strengthening problem-solving skills, and turning ideas into working applications.
+Passionate about building practical applications, solving problems, and continuously improving my software development skills.
 
-<p>
+<p align="center">
   <a href="https://dulcet-semolina-aac8d1.netlify.app/">
-    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Website-0A66C2?style=for-the-badge" alt="Live Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge" alt="Portfolio">
   </a>
   <a href="https://github.com/bhanusri-manukonda">
     <img src="https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
-  <a href="http://www.linkedin.com/in/bhanusri-manukonda-2a30233b3">
+  <a href="https://www.linkedin.com/in/bhanusri-manukonda-2a30233b3/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
 </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=bhanusri-manukonda&style=flat&color=blue)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bhanusri-manukonda&style=flat&color=blue" alt="Profile Views">
+</p>
 
 ---
 
 ## 👋 About Me
 
-Hi! I'm **Bhanusri Manukonda**, a Computer Science and Engineering student at Aditya College of Engineering and Technology, working toward my B.Tech degree in 2027.
+Hi! I'm **Bhanusri Manukonda**, a Computer Science and Engineering student at Aditya College of Engineering and Technology, pursuing my B.Tech degree (2023–2027).
 
-I'm interested in software engineering, full-stack web development, and building applications that solve practical problems.
+I am passionate about software development, full-stack web development, and building applications that solve real-world problems.
 
-I enjoy learning new technologies, developing projects, debugging applications, and improving my programming and problem-solving skills.
+I enjoy exploring new technologies, developing projects, debugging applications, and continuously strengthening my programming and problem-solving skills.
 
-My current focus is on strengthening my foundations in **Java, Python, Data Structures and Algorithms, SQL, databases, and full-stack development** while preparing for internships and entry-level software development opportunities.
+Currently, I am focusing on improving my knowledge of **Java, Python, Data Structures and Algorithms, SQL, DBMS, and Full-Stack Development** while preparing for internships and entry-level software development opportunities.
 
-- 🎓 **Education:** B.Tech in Computer Science and Engineering
-- 💻 **Interests:** Software Development, Full-Stack Development, Problem Solving
-- 🛠️ **Project Experience:** Web applications, e-commerce platforms, and browser-based games
-- 📚 **Currently Improving:** DSA, programming fundamentals, databases, and application development
-- 🎯 **Goal:** Secure a software development internship or entry-level opportunity and grow into a skilled software engineer
+- 🎓 **Degree:** B.Tech in Computer Science and Engineering
+- 💻 **Interests:** Software Engineering, Full-Stack Development, Problem Solving
+- 🚀 **Project Experience:** E-commerce applications, online bookstores, web applications, and browser-based games
+- 📚 **Currently Learning:** DSA, Java, Python, SQL, and application development
+- 🎯 **Career Goal:** To become a skilled software engineer and contribute to real-world software projects.
 
 ---
 
@@ -77,141 +75,141 @@ My current focus is on strengthening my foundations in **Java, Python, Data Stru
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
-### Computer Science Foundations
+### Computer Science Fundamentals
 
 - Data Structures and Algorithms (DSA)
 - Object-Oriented Programming (OOP)
 - Database Management Systems (DBMS)
-- Problem Solving and Programming Fundamentals
+- Problem Solving
+- Programming Fundamentals
 
 ---
 
 ## 🚀 Featured Projects
 
-Here are some of the projects I've worked on while learning and applying software development concepts.
+### 1. 📚 Books World – MERN Online Bookstore
 
-### 1. 📚 Books World — MERN Online Bookstore
+**Tech Stack:** MongoDB | Express.js | React.js | Node.js | Vite
 
-**Tech Stack:** MongoDB · Express.js · React.js · Node.js · Vite
+A full-stack online bookstore that provides users with a convenient platform to explore books, manage wishlists, and place orders.
 
-A full-stack online bookstore designed to provide customers with a convenient way to explore books, manage wishlists, and place orders.
-
-**Key Features**
-- Book catalogue with 60+ seeded books and book-cover images.
+**Key Features:**
+- Book catalogue with 60+ seeded books and cover images.
 - Book categories, search, and detailed book pages.
-- Discounted pricing with original and final prices.
-- Persistent wishlist with backend synchronization.
+- Discounted pricing and original price display.
+- Wishlist with backend synchronization.
 - Shopping cart, checkout, and order management.
 - JWT-based authentication and protected routes.
 - Admin dashboard for managing books, users, and orders.
-- Book recommendations based on category and author.
+- Book recommendations based on categories and authors.
 
-**What I Practiced:** REST API integration, database models, authentication, React context, application state management, and full-stack development.
+**Skills Applied:** REST API integration, MongoDB database models, authentication, React Context API, state management, and full-stack development.
 
 ---
 
-### 2. 🛍️ ShopEZ — E-Commerce Application
+### 2. 🛍️ ShopEZ – E-Commerce Application
 
-**Tech Stack:** React · Vite · Tailwind CSS · Node.js · Express.js · MongoDB
+**Tech Stack:** React | Vite | Tailwind CSS | Node.js | Express.js | MongoDB
 
-An e-commerce application designed around a product storefront and shopping experience, with administrative features for managing the platform.
+An e-commerce application designed to provide a smooth online shopping experience with product management and administrative functionality.
 
-**Key Features**
+**Key Features:**
 - Product browsing and product detail pages.
-- Shopping cart, wishlist, and checkout workflows.
-- Coupon and discount functionality.
+- Shopping cart and wishlist functionality.
+- Checkout and coupon management.
 - User profiles and order management.
-- Administrative dashboards for products, categories, orders, and users.
-- Product and sales analytics features in the admin interface.
+- Admin dashboard for products, categories, orders, and users.
+- Product and sales analytics interface.
 
-**What I Practiced:** Building user-facing interfaces, organizing frontend components, connecting application features with backend services, and structuring an e-commerce application.
+**Skills Applied:** React development, component-based architecture, API integration, backend connectivity, and e-commerce application development.
 
 ---
 
 ### 3. 🧠 MindCube 3D IQ Game
 
-**Tech Stack:** HTML · CSS · JavaScript · Python · Flask
+**Tech Stack:** HTML | CSS | JavaScript | Python | Flask
 
-An interactive browser-based puzzle game concept designed to challenge logical thinking through puzzles and progressive levels.
+An interactive browser-based puzzle game designed to challenge logical thinking through puzzles and progressive levels.
 
-**Project Focus**
-- Browser-based puzzle interaction.
-- JavaScript frontend with a Python Flask backend.
+**Project Highlights:**
+- Interactive browser-based gameplay.
+- Python Flask backend integration.
 - Puzzle logic organized into Python modules.
-- Interactive gameplay and level-based challenges.
+- Level-based challenges and puzzle-solving mechanics.
 
-**What I Practiced:** Frontend/backend integration, Python application structure, puzzle logic, and interactive web development.
-
----
-
-### 4. 🎮 ORB ESCAPE — Browser-Based Game
-
-**Tech Stack:** Python · JavaScript · HTML · CSS
-
-A browser-game project focused on interactive gameplay and puzzle-solving mechanics.
-
-**Project Focus**
-- Interactive game experience.
-- Solver and hint functionality in the Python-side implementation.
-- Verification of game logic.
-- Browser interaction and dragging that still require hands-on gameplay testing.
-
-**What I Practiced:** Game logic, debugging, testing, and the relationship between application logic and browser-based interaction.
+**Skills Applied:** JavaScript development, Python programming, Flask integration, and logical problem solving.
 
 ---
 
-### 5. 🛒 ShopZone — Django E-Commerce Website
+### 4. 🎮 ORB ESCAPE – Browser-Based Game
 
-**Tech Stack:** Python · Django · SQLite · Bootstrap · JavaScript
+**Tech Stack:** Python | JavaScript | HTML | CSS
 
-An e-commerce website built to practice backend development and common shopping workflows.
+A browser-based game project focused on interactive gameplay, puzzle-solving mechanics, and game logic.
 
-**Key Features**
+**Project Highlights:**
+- Interactive gameplay experience.
+- Solver and hint functionality.
+- Game logic verification and debugging.
+- Browser-based interaction and drag functionality.
+
+**Skills Applied:** Python programming, JavaScript, game logic, debugging, and software testing.
+
+---
+
+### 5. 🛒 ShopZone – Django E-Commerce Website
+
+**Tech Stack:** Python | Django | SQLite | Bootstrap | JavaScript
+
+An e-commerce website developed to understand backend development and implement common online shopping workflows.
+
+**Key Features:**
 - Product categories and product browsing.
 - Shopping cart functionality.
 - Product reviews.
-- Checkout flow with simulated payment options.
-- Administrative management through Django.
+- Checkout workflow with simulated payment options.
+- Product and order management through Django administration.
 
-**What I Practiced:** Django application structure, database integration, backend logic, templates, and e-commerce workflows.
+**Skills Applied:** Django framework, database integration, backend development, templates, and e-commerce workflows.
 
 ---
 
-### 6. 🌐 Python NetTool
+### 6. 🌐 Python NetTool – Networking Utility
 
-**Tech Stack:** Python · Networking Fundamentals
+**Tech Stack:** Python | Networking Fundamentals
 
-A small Python networking utility project designed to explore basic network diagnostic tasks.
+A Python-based networking utility developed to explore basic networking concepts and diagnostic operations.
 
-**Project Focus**
+**Project Highlights:**
 - Local port scanning.
 - DNS lookup.
-- Practical exploration of networking concepts through Python.
+- Command-line-based networking utilities.
+- Practical exploration of networking fundamentals.
 
-**What I Practiced:** Python scripting, networking fundamentals, and command-line-oriented development.
-
----
-
-> **Project note:** The descriptions above summarize the projects and implementations discussed during development. Visit each repository for its current source code, setup instructions, screenshots, and verified functionality.
+**Skills Applied:** Python scripting, networking fundamentals, and problem solving.
 
 ---
 
 ## 🎓 Education
 
-**B.Tech — Computer Science and Engineering**  
+**B.Tech – Computer Science and Engineering**
+
 Aditya College of Engineering and Technology, Surampalem  
 2023 – 2027
 
-**Intermediate — MPC**  
+**Intermediate – MPC**
+
 Vikas Junior College, Samisragudem  
 2021 – 2023
 
-**SSC**  
+**SSC**
+
 St Ann's English Medium School, Nidadavole  
 2013 – 2021
 
@@ -219,45 +217,44 @@ St Ann's English Medium School, Nidadavole
 
 ## 💼 Internship Experience
 
-**Web Development Internship — APSSDC**
+**Web Development Internship – APSSDC**
 
-An opportunity to develop practical exposure to web development concepts and application building.
+- Gained practical exposure to web development concepts.
+- Worked on developing and understanding web-based applications.
+- Improved knowledge of application development and technical implementation.
 
-*Add your exact internship dates, responsibilities, certificate, and project details here when you have them available.*
+*Add your actual internship dates, responsibilities, project details, and certificate link to make this section more informative.*
 
 ---
 
 ## 📜 Certifications
 
-I continue to build my technical knowledge through programming practice, technical learning, and project development.
+I continuously improve my technical knowledge through programming practice, technical learning, and project development.
 
-Add your verified certifications here in this format:
+Add your completed certifications here:
 
-- **Certification Name** — Issuing Organization · Year
-- **Certification Name** — Issuing Organization · Year
+- **Certification Name** – Issuing Organization | Year
+- **Certification Name** – Issuing Organization | Year
 
-*Only list certifications you have actually completed. Link each certificate when a shareable verification link is available.*
+*Include only certifications you have successfully completed.*
 
 ---
 
-## 📈 My Development Journey
-
-I believe consistent practice and real project development are important parts of becoming a stronger software developer.
-
-My current priorities are:
+## 📈 Current Learning Goals
 
 - Strengthening Java and Python programming fundamentals.
-- Practicing DSA and coding problems for technical interviews.
+- Practicing Data Structures and Algorithms.
 - Improving SQL, DBMS, and database design knowledge.
-- Building and refining full-stack applications.
-- Writing cleaner code and documenting projects effectively.
-- Preparing for internships, assessments, and software engineering interviews.
+- Developing and refining full-stack applications.
+- Writing clean, maintainable, and reusable code.
+- Preparing for technical interviews and coding assessments.
+- Exploring internship and software development opportunities.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect!
 
-I'm interested in learning opportunities, internships, and entry-level roles related to software development.
+I'm open to learning opportunities, internships, collaborations, and entry-level software development roles.
 
 <p align="left">
   <a href="https://dulcet-semolina-aac8d1.netlify.app/">
@@ -273,10 +270,8 @@ I'm interested in learning opportunities, internships, and entry-level roles rel
 
 ---
 
-<div align="center">
-
-### 💡 Learn. Build. Improve. Repeat.
-
-*Thanks for visiting my portfolio repository!*
-
-</div>
+<p align="center">
+  <b>💡 Learn. Build. Improve. Repeat.</b>
+  <br>
+  Thanks for visiting my GitHub profile!
+</p>
